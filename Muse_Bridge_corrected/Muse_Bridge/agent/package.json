@@ -1,0 +1,13 @@
+{
+  "name": "claude-ae-bridge-agent",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Read-only file bridge agent for ae-motion-mcp v2.28.3. No dependencies; Node built-ins only.",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "start": "node src/bridge_agent.mjs",
+    "approve": "node src/approver.mjs",
+    "test": "node test/self_test.mjs"
+  }
+}
