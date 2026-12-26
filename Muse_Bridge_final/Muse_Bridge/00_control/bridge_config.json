@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "bridge_root": "D:\\Specialist\\AE_Specialist\\Muse_Bridge",
+  "mcp_server_path": "D:\\Specialist\\AE_Specialist\\mcp-server\\dist\\index.js",
+  "persistent_mcp_client": true,
+  "mode": "read_only",
+  "allow_jsx": false,
+  "allow_mutation": false,
+  "allow_destructive_tools": false,
+  "public_network_exposure": false,
+  "allowed_directories": [
+    "D:\\Specialist\\AE_Specialist\\Muse_Bridge"
+  ],
+  "allowed_tools": [
+    "get_project",
+    "get_comp",
+    "get_layer",
+    "list_properties",
+    "get_keyframes",
+    "find_effects",
+    "get_text",
+    "find_fonts",
+    "list_markers",
+    "review_motion",
+    "get_camera"
+  ],
+  "approval": {
+    "method": "local_hmac_sha256",
+    "secret_location": "outside_bridge_root_local_only",
+    "secret_accessible_to_claude": false,
+    "verify_signature": true,
+    "verify_job_manifest_hash": true,
+    "verify_expiry": true,
+    "single_use_nonce": true,
+    "max_approval_age_seconds": 900
+  },
+  "timeouts": {
+    "tool_call_seconds": 60,
+    "heartbeat_seconds": 10,
+    "lock_stale_seconds": 120
+  }
+}
